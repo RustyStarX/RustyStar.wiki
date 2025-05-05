@@ -1,8 +1,8 @@
-# Config Path:
+## Config Path:
 
 `%AppPath%/RustyStarX/RustyStar/config/config.toml`
 
-# Commented Default Configuration
+## Commented Default Configuration
 
 ```toml
 # throttle all processes on startup
