@@ -11,26 +11,44 @@ throttle_all_startup = true
 system_process = true
 # define bypass list (ignored in blacklist_only mode of `listen_new_process`)
 whitelist = [
-    "RustyStar.exe",
-    "explorer.exe",
-    "dwm.exe",
-    "csrss.exe",
-    "svchost.exe",
-    "Taskmgr.exe",
-    "smss.exe",
-    "ChsIME.exe",
-    "ctfmon.exe",
-    "WUDFRd.exe",
-    "WUDFHost.exe",
-    "msedge.exe",
-    "ApplicationFrameHost.exe",
-    "[System Process]",
-    "System",
-    "Registry",
-    "wininit.exe",
-    "services.exe",
-    "lsass.exe",
-    "SecurityHealthService.exe",
+# ourself
+"RustyStar.exe",
+# System processes
+"explorer.exe",
+# Windows Manager of Windows
+"dwm.exe",
+# CSRSS core process
+"csrss.exe",
+# Windows services process
+"svchost.exe",
+# Task Manager
+"Taskmgr.exe",
+# Session Manager Subsystem
+"smss.exe",
+# Chinese input method
+"ChsIME.exe",
+# Speech-To-Text, Screen keyboard, handwrite input, e.g.
+"ctfmon.exe",
+# Windows User Mode Driver Framework
+"WUDFRd.exe",
+"WUDFHost.exe",
+# Edge is energy aware
+"msedge.exe",
+# UWP special handle
+"ApplicationFrameHost.exe",
+# system itself
+"[System Process]",
+"System",
+"Registry",
+# parent of "services.exe"
+"wininit.exe",
+# parent of "svchost.exe", "wudfhost.exe", e.g.
+"services.exe",
+# Local Security Authority Subsystem Service
+"lsass.exe",
+# part of the Windows Security Center,
+# responsible for monitoring and reporting the security status of your system
+"SecurityHealthService.exe",
 ]
 
 [listen_new_process]
